@@ -1,0 +1,86 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+   padding: 25px;
+}
+#cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    float: left; 
+    margin: 20px;
+    background-color: lightgray;
+    color: black;
+    padding-bottom: 20px;
+}
+.cardcontainer,.foodcardscontainer,.moviecardscontainer,.productcardscontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 30px;
+    padding: 10px;
+    gap:20px;
+}
+#title_heading,#foodcard_title,#movie_card_heading,#product_heading{
+    text-align: center;
+    font-size: 25px;
+    font-family:sans-serif;
+}
+.hotel_cards,.food_cards,.movie_cards,.product_cards{
+    width:320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border: 5px solid gray;
+    padding: 20px;
+    border-radius: 35px;
+    background-color: aliceblue;
+
+}
+.cardimg{
+    width:320px;
+    padding: 20px;
+    border-radius: 70px;
+}
+#description,#location,#price,#amenities,.fd_texttools,.mv_texttools,.prod_texttools{
+    font-size: 16px;
+    padding: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#rating{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 2px;
+}
+#amenities_list{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#hotel_cards{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.hotel_cards:hover,.food_cards:hover,.movie_cards:hover,.product_cards:hover{
+    scale: 1.05;
+    box-shadow: 0px 0px 20px lightgray,0px 0px 40px lightgray,0px 0px 60px lightgray;
+    background-color: peachpuff;
+}
+.cardimg:hover,#moviecard_images:hover,#foodcard_images:hover{
+    transition: transform 1000ms;
+    transform: rotate(360deg) scale(1.7);
+}
+#moviecard_images,#foodcard_images,#product_images{
+    width: 250px;
+    height:250px;
+    border-radius: 50px;
+    padding:20px;
+}
+.headings{
+    text-align: center;
+    font-size: 40px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
